@@ -1,4 +1,4 @@
-ㅤㅤ ㅤㅤㅤㅤㅤ![](https://komarev.com/ghpvc/?username=your-github-username&color=000000&label=ヾ⁠(⁠’⁠Ｏ⁠’)⁠/)
+ㅤㅤ ㅤㅤㅤㅤㅤ![](https://komarev.com/ghpvc/?username=your-github-username&color=8E0900&label=ヾ⁠(⁠’⁠Ｏ⁠’)⁠/)
 
 <!--
 **eternaI-life/eternaI-life** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
